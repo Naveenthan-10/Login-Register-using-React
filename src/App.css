@@ -1,0 +1,23 @@
+#root {
+  max-width: 1920px;
+  /* margin: 0 auto;
+  padding: 2rem; */
+  text-align: center;
+}
+
+.naxx{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  padding: 5px;
+  margin: 15px;
+  gap: 10px;
+  
+}
+button{
+  background-color: bisque;
+  border-radius: 15%;
+  height: 50px;
+  width: 150px;
+  font-size: 25px;
+}

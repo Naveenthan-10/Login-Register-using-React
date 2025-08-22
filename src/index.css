@@ -1,0 +1,29 @@
+*{
+  
+  text-align: center;
+  background-color: rgb(193, 240, 224);
+}
+.btn-box{
+  background-color: aqua;
+  height: 30px;
+  width: 100px;
+  border-radius: 10%;
+  /* padding: 10px; */
+  margin: 10px;
+}
+.input-box{
+  padding: 10px;
+  margin: 10px;
+  /* max-width: 300px; */
+
+}
+label{
+  color: brown;
+  font-size: 25px;
+}
+input{
+  font-size: 20px;
+}
+select{
+  font-size: 20px;
+}
